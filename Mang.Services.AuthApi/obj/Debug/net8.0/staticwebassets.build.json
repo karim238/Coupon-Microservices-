@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "U/k5dMJXh7oXMRZaKU2c6S3xAEi0i17qLOO77D4LTqs=",
+  "Source": "Mang.Services.AuthApi",
+  "BasePath": "_content/Mang.Services.AuthApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

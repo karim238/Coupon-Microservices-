@@ -1,0 +1,6 @@
+@Mang.Services.AuthApi_HostAddress = http://localhost:5236
+
+GET {{Mang.Services.AuthApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
